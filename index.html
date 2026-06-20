@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>薩提爾溝通型態測驗 | 大學生專屬版 🔍</title>
+  <meta name="description" content="專為大學生設計的薩提爾溝通型態與生存姿態測驗。透過趣味的校園與生活案例，探索你的溝通盲點與內在資源，邁向一致性的健康溝通！">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- Header -->
+    <header>
+      <div class="logo" id="header-logo">
+        Satir<span>Test</span>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-secondary btn-icon" id="theme-toggle" title="切換主題" aria-label="切換深淺色模式">
+          <!-- Sun Icon -->
+          <svg class="theme-icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <!-- Moon Icon -->
+          <svg class="theme-icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="btn btn-secondary btn-icon" id="admin-trigger" title="教師模式" aria-label="進入教師模式">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.1a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      
+      <!-- SCREEN 1: Welcome/Start -->
+      <section id="screen-welcome" class="screen active">
+        <div class="glass-card welcome-card">
+          <div class="welcome-badge">Virginia Satir Model</div>
+          <h1 class="welcome-title">大學生薩提爾<br>溝通型態測驗</h1>
+          <p class="welcome-description">
+            在面對小組報告、戀愛衝突、社團拉扯或家長碎念時，你通常都怎麼應對？本測驗包含 20 題最貼近大學生活的實景案例，帶你揭曉自己潛在的「求生存溝通姿態」。
+          </p>
+
+          <div class="stance-previews">
+            <div class="stance-preview-card sp-placating">
+              <h4>🙇‍♂️ 討好型</h4>
+              <p>忽略自己，迎合他人。總是道歉、說沒關係，把責任往身上攬。</p>
+            </div>
+            <div class="stance-preview-card sp-blaming">
+              <h4>👉 指責型</h4>
+              <p>忽略他人，保護自己。習慣性挑釁、怪罪，用強硬包裝內心焦慮。</p>
+            </div>
+            <div class="stance-preview-card sp-super">
+              <h4>🧊 超理智型</h4>
+              <p>忽略自己與他人，只講邏輯。滿口道理與數據，避談真實情感。</p>
+            </div>
+            <div class="stance-preview-card sp-irrelevant">
+              <h4>🤪 打岔型</h4>
+              <p>三者皆忽視。用幽默、轉移話題或無厘頭搞笑來逃避當前壓力。</p>
+            </div>
+          </div>
+
+          <div class="nickname-form">
+            <div class="input-group">
+              <label for="student-nickname" class="input-label">請輸入你的暱稱 (施測紀錄將顯示此名稱)：</label>
+              <input type="text" id="student-nickname" class="text-input" placeholder="例如：台大陳柏霖、社團小明" maxlength="20" autocomplete="off">
+              <div id="nickname-error" class="error-message">請輸入暱稱後再開始測驗</div>
+            </div>
+            <button id="btn-start" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">
+              開始探索自我溝通型態
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREEN 2: Quiz Assessment -->
+      <section id="screen-quiz" class="screen">
+        <div class="glass-card">
+          <div class="quiz-header">
+            <span class="category-tag" id="current-category">載入中...</span>
+            <span class="question-counter" id="question-progress">第 1 / 20 題</span>
+          </div>
+
+          <div class="progress-container">
+            <div id="progress-indicator" class="progress-bar"></div>
+          </div>
+
+          <div class="question-container">
+            <p class="question-text" id="question-text">題目載入中...</p>
+            <div class="options-container" id="options-list">
+              <!-- Options dynamic markup -->
+            </div>
+          </div>
+
+          <div class="quiz-navigation">
+            <button id="btn-back" class="btn btn-secondary">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+              上一題
+            </button>
+            <span style="visibility: hidden;" id="placeholder-nav"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREEN 3: Results Analysis -->
+      <section id="screen-results" class="screen">
+        <div class="glass-card results-card">
+          <div class="results-header">
+            <p class="results-welcome"><span id="result-nickname">學生</span> 的測驗結果已出爐！</p>
+            <p class="results-welcome" style="font-size: 0.9rem; margin-bottom: 1.5rem;">你的主要溝通型態為：</p>
+            <div class="results-badge" id="dominant-badge">
+              載入中...
+            </div>
+          </div>
+
+          <!-- Radar Chart & Bar Charts -->
+          <div class="results-vis-container">
+            <div class="radar-chart-container">
+              <svg id="radar-chart-svg" viewBox="0 0 200 200" width="200" height="200">
+                <!-- SVG Radar Chart drawn programmatically -->
+              </svg>
+            </div>
+            <div class="bar-charts-list" id="bar-charts-list">
+              <!-- Bar chart items -->
+            </div>
+          </div>
+
+          <!-- Copyable Share Code -->
+          <div class="share-box">
+            <div class="share-title">
+              <span>📤 學生結果分享碼</span>
+              <span style="color: var(--accent-emerald); font-size: 0.8rem; display: none;" id="copy-success">✓ 複製成功</span>
+            </div>
+            <p class="share-desc">若你的老師在另一台設備施測，你可以複製此代碼，傳送給老師貼入教師後台，老師就能收錄你的成績！</p>
+            <div class="share-code-row">
+              <div class="share-code-display" id="share-code-display">Generative...</div>
+              <button id="btn-copy-code" class="btn btn-teal">複製代碼</button>
+            </div>
+          </div>
+
+          <!-- Style Profile Text -->
+          <div class="style-analysis-section">
+            <h3 class="style-desc-title">💡 深度風格剖析</h3>
+            <div class="analysis-blocks">
+              <div class="analysis-block strengths">
+                <h5>🌟 這種風格潛在的資源與優勢</h5>
+                <p id="style-strengths">載入中...</p>
+              </div>
+              <div class="analysis-block blindspots">
+                <h5>⚠️ 在人際關係中的盲點與代價</h5>
+                <p id="style-blindspots">載入中...</p>
+              </div>
+              <div class="analysis-block growth">
+                <h5>🌱 給你的自我成長與轉化建議</h5>
+                <p id="style-growth">載入中...</p>
+              </div>
+            </div>
+
+            <!-- Congruent Growth Target -->
+            <div class="congruent-info">
+              <h4>🌿 薩提爾的理想狀態：一致性溝通 (Congruence)</h4>
+              <p>
+                「一致性」是指我們在溝通時，能夠**同時關照「自己（自我感受與需求）」、「他人（對方的感受與期望）」以及「情境（當下的客觀事實）」**。當我們學會不隱藏自己（如討好）、不指責他人、不逃避情緒（如超理智與打岔），我們便能用最真誠、穩定且負責的態度表達自我，建立健康而和諧的深刻關係。
+              </p>
+            </div>
+          </div>
+
+          <div class="results-footer-btns">
+            <button id="btn-restart" class="btn btn-secondary">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path>
+              </svg>
+              重新測驗
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREEN 4: Teacher Dashboard -->
+      <section id="screen-teacher" class="screen">
+        <div class="glass-card">
+          <div class="teacher-header">
+            <h1 class="teacher-title">👨‍🏫 薩提爾測驗・教師管理後台</h1>
+            <button id="btn-exit-teacher" class="btn btn-secondary">返回首頁</button>
+          </div>
+
+          <div class="dashboard-controls">
+            <!-- Search bar -->
+            <div class="search-box-container">
+              <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="text" id="teacher-search" class="text-input search-input" placeholder="搜尋學生暱稱..." autocomplete="off">
+            </div>
+
+            <!-- Data Operations -->
+            <div class="action-buttons-group">
+              <button id="btn-import-trigger" class="btn btn-teal">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5v14M5 12h14"></path>
+                </svg>
+                匯入學生分享碼
+              </button>
+              <button id="btn-export-csv" class="btn btn-secondary">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"></path>
+                </svg>
+                匯出 Excel (CSV)
+              </button>
+              <button id="btn-clear-all" class="btn btn-danger">
+                清空資料
+              </button>
+            </div>
+          </div>
+
+          <!-- Table Container -->
+          <div class="table-responsive">
+            <table class="student-table" id="student-table">
+              <thead>
+                <tr>
+                  <th>序號</th>
+                  <th>學生暱稱</th>
+                  <th>測驗時間</th>
+                  <th>主導溝通風格</th>
+                  <th>詳細分數 (討好 / 指責 / 超理智 / 打岔)</th>
+                  <th>操作</th>
+                </tr>
+              </thead>
+              <tbody id="student-table-body">
+                <!-- Table rows generated in JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <span>© 2026 薩提爾測驗分析小組</span>
+      <span>•</span>
+      <button class="link-btn" id="footer-admin-link">教師管理入口</button>
+    </footer>
+  </div>
+
+  <!-- MODAL 1: Passcode Entry -->
+  <div class="modal-overlay" id="modal-passcode">
+    <div class="modal-card">
+      <h3 class="modal-title">🔒 進入教師模式</h3>
+      <p class="modal-desc">此區域僅限課程指導教師存取。請輸入四位數密碼以解鎖學生名單：</p>
+      
+      <div class="input-group">
+        <input type="password" id="teacher-password" class="text-input" style="text-align: center; letter-spacing: 0.5rem; font-size: 1.5rem;" maxlength="6" autofocus placeholder="••••">
+        <div id="passcode-error" class="error-message">密碼不正確，請重新輸入</div>
+      </div>
+
+      <div class="modal-btn-row">
+        <button id="btn-passcode-cancel" class="btn btn-secondary">取消</button>
+        <button id="btn-passcode-submit" class="btn btn-primary">解鎖後台</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: Import Share Code -->
+  <div class="modal-overlay" id="modal-import">
+    <div class="modal-card">
+      <h3 class="modal-title">📤 匯入學生測驗代碼</h3>
+      <p class="modal-desc">請將學生在完成測驗後產生的「分享代碼」貼在下方：</p>
+      
+      <div class="input-group">
+        <input type="text" id="import-code-input" class="text-input" placeholder="將分享碼貼於此處 (例如: eyJuaWNrbmFtZSI6Ii..." autocomplete="off">
+        <div id="import-error" class="error-message">無效的分享代碼，請確認是否複製完整</div>
+      </div>
+
+      <div class="modal-btn-row">
+        <button id="btn-import-cancel" class="btn btn-secondary">取消</button>
+        <button id="btn-import-submit" class="btn btn-primary">解析並新增</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script Includes -->
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
